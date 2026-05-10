@@ -22,7 +22,8 @@ Testing project completed during an internship, covering both **manual** and **a
 
 ## 🖼️ Preview
 
-<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/e01c7fd6-c88b-478a-b910-41ad8f364cd8" />
+<img width="1895" height="870" alt="image" src="https://github.com/user-attachments/assets/cab5f627-f34a-4d25-b1c5-bdc4562056d4" />
+
 
 
 ---
